@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "peptides-for-pets": { "type": "http", "url": "https://peptidesfor.dog/api/mcp/" }
+  }
+}

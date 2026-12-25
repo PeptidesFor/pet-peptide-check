@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dog.peptidesfor/pet-peptide-check",
+  "title": "Peptides For Pets",
+  "description": "Check pet peptide sellers and look up peptides and conditions for dogs, cats and horses. No doses.",
+  "version": "0.1.0",
+  "websiteUrl": "https://peptidesfor.dog",
+  "remotes": [{ "type": "streamable-http", "url": "https://peptidesfor.dog/api/mcp/" }]
+}

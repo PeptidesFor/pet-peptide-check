@@ -1,0 +1,11 @@
+{
+  "name": "pet-peptide-check",
+  "version": "0.2.0",
+  "description": "Checks shops that sell peptides for dogs, cats and horses against seven facts anyone can confirm, looks up what is known about each peptide, and prepares owners to talk to their vet. Never gives doses.",
+  "author": {
+    "name": "Peptides For Pets",
+    "url": "https://peptidesfor.dog"
+  },
+  "homepage": "https://peptidesfor.dog",
+  "privacyPolicyUrl": "https://peptidesfor.dog/about/privacy/"
+}

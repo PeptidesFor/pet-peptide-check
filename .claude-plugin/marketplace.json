@@ -1,0 +1,11 @@
+{
+  "name": "peptides-for-pets",
+  "owner": { "name": "Peptides For Pets" },
+  "plugins": [
+    {
+      "name": "pet-peptide-check",
+      "source": "./plugins/pet-peptide-check",
+      "description": "Check pet peptide sellers and prepare questions for the vet, with facts from peptidesfor.dog, peptidesfor.cat and peptidesfor.horse."
+    }
+  ]
+}
