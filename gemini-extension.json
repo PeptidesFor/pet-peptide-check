@@ -1,6 +1,6 @@
 {
   "name": "pet-peptide-check",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Check pet peptide sellers and look up peptides and conditions for dogs, cats and horses. No doses.",
   "mcpServers": {
     "peptides-for-pets": {

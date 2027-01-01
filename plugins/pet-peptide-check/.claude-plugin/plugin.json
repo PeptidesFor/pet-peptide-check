@@ -1,7 +1,7 @@
 {
   "name": "pet-peptide-check",
   "license": "MIT",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Checks shops that sell peptides for dogs, cats and horses against seven facts anyone can confirm, looks up what is known about each peptide, and prepares owners to talk to their vet. Never gives doses.",
   "author": {
     "name": "Peptides For Pets",

@@ -40,7 +40,7 @@ Other apps are in the [install guide](docs/install.md).
 ## What it will not do
 
 - Give a dose, amount, schedule or mixing instructions.
-- Say that a peptide works, helps or is safe. None sold for pets is FDA-approved or officially tested in them.
+- Say that a peptide works, helps or is safe. None of the peptides these shops sell is FDA-approved or officially tested in pets.
 - Call a shop a scam. It says what the shop does not show.
 - Replace your vet. If your animal is suddenly much worse, phone one now.
 
