@@ -1,6 +1,6 @@
 # The server
 
-Address: `https://peptidesfor.dog/api/mcp/` (Streamable HTTP, read-only, no sign-in). Keep the last slash.
+**Not live yet.** Address: `https://peptidesfor.dog/api/mcp/` (Streamable HTTP, read-only, no sign-in). Keep the last slash.
 
 | Lookup | Send | Returns |
 |---|---|---|
@@ -11,6 +11,12 @@ Address: `https://peptidesfor.dog/api/mcp/` (Streamable HTTP, read-only, no sign
 
 `animal` is `dog`, `cat` or `horse`.
 
-## Where its code is
+Every lookup is marked read-only. When a name is not found, the answer lists names that would work.
 
-The server runs inside the website, in the `peptides-for-pets` repository: `web/app/api/mcp/` and `web/lib/mcp/`, with notes in `web/MCP.md`. It reads the same data as the pages, so an update to a seller changes the page and the answer together. A copy here would go out of date.
+## Where the answers come from
+
+The server runs inside our websites and reads the same facts as the pages, so a correction changes the page and the answer together. Its code is not in this repository.
+
+## For registries
+
+`server.json` is our entry for the [official MCP registry](https://registry.modelcontextprotocol.io). It is not submitted yet.

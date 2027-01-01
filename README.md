@@ -1,49 +1,63 @@
+![Pet peptide check, by Peptidesfor](assets/social-preview.png)
+
 # Pet peptide check
 
-Helps Claude with two jobs for owners who read about peptides for a dog, cat or horse: checking what a shop shows about its products, and preparing for the talk with the vet. It adds two skills and one read-only server.
+Is this shop any good, and what do I ask my vet? Two skills and one server help Claude answer that for dogs, cats and horses. They give no doses.
 
-## What is inside
+> **Status:** the server is not live yet. The skills install and run without it: for a shop they then read its own pages, and the lookups start working when the server is released.
 
-- **Skill `check-pet-peptide-seller`:** seven checks for any shop that sells peptides for dogs, cats or horses, and how to read a lab report.
-- **Skill `prepare-pet-peptide-vet-visit`:** a one-page note for the vet, with what the owner is considering or already giving and what to ask.
-- **Server `peptides-for-pets`** (`https://peptidesfor.dog/api/mcp/`, no sign-in), with four lookups: check a seller, list sellers, look up a peptide, look up a condition.
+## What you can ask
 
-## What it sends and fetches
+- "Is this shop that sells BPC-157 for dogs legit?"
+- "Read this lab report. Is it for the product I would get?"
+- "Which shops for cats show a lab report?"
+- "My dog has a torn ACL and I'm thinking about a peptide. What do I ask the vet?"
 
-Claude sends the server only what a lookup needs: a shop, peptide or condition name, and the animal. The note for the vet stays in the conversation. The server returns text from peptidesfor.dog, peptidesfor.cat and peptidesfor.horse, with links to those pages. It records which lookup was used, the animal and whether there was an answer. It does not record what was typed. For a shop we have not checked, the skill asks Claude to open that shop's own pages and the FDA's site.
-
-## What it does not do
-
-It gives no doses, amounts or schedules, does not claim that any peptide works, and does not replace a vet. No peptide sold for pets is FDA-approved or officially tested in them.
-
-A seller answer links to the shop. Some of those links pay us a commission, and each one says whether it does. Payment changes neither the checks nor the order.
+More in [examples](docs/examples.md).
 
 ## Install
 
-**Status, 25 December 2026:** the server is not live yet, so the lookups below work only after it is released.
-
-**Claude Code**, for people who can open this repository:
+**Claude Code**, skills and server together:
 
 ```
-/plugin install pet-peptide-check --marketplace IvanZidov/pet-peptide-check
+/plugin install pet-peptide-check --marketplace peptidesfor/pet-peptide-check
 ```
 
-**Claude app or claude.ai**, the lookups only: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peptides%20For%20Pets&connectorUrl=https%3A%2F%2Fpeptidesfor.dog%2Fapi%2Fmcp%2F).
+**Claude on the web or phone**, the lookups only, once the server is live: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peptides%20For%20Pets&connectorUrl=https%3A%2F%2Fpeptidesfor.dog%2Fapi%2Fmcp%2F).
 
-## What is where
+Other apps are in the [install guide](docs/install.md).
 
-| Path | What it is |
+## What is inside
+
+| Part | What it does |
 |---|---|
-| `plugins/pet-peptide-check/` | The plugin: both skills, the server connection and the icon |
-| `.claude-plugin/marketplace.json` | Lets Claude Code install the plugin from this repository |
-| `server.json` | The entry for the public MCP registry, not submitted yet |
-| `docs/server.md` | The four lookups and where the server's code is |
-| `evals/evals.json` | Test questions for the skills, with what a good answer does |
+| Skill [`check-pet-peptide-seller`](plugins/pet-peptide-check/skills/check-pet-peptide-seller/SKILL.md) | Runs seven checks on a shop and reads a lab report |
+| Skill [`prepare-pet-peptide-vet-visit`](plugins/pet-peptide-check/skills/prepare-pet-peptide-vet-visit/SKILL.md) | Writes a one-page note for the vet |
+| Server `peptides-for-pets` | Four read-only lookups: one shop, a list of shops, a peptide, a condition |
 
-## Before a release
+## What it will not do
 
-1. Run `claude plugin validate .` and `claude plugin validate plugins/pet-peptide-check`.
-2. Ask Claude the questions in `evals/evals.json` with the plugin installed.
-3. Raise `version` in `plugins/pet-peptide-check/.claude-plugin/plugin.json`.
+- Give a dose, amount, schedule or mixing instructions.
+- Say that a peptide works, helps or is safe. None sold for pets is FDA-approved or officially tested in them.
+- Call a shop a scam. It says what the shop does not show.
+- Replace your vet. If your animal is suddenly much worse, phone one now.
 
-A public listing also needs a licence, which has not been chosen.
+## Paid links
+
+A shop answer from the server links to that shop. Some of those links pay us a commission, and each one says "Paid link" or "Not a paid link". Payment changes neither the checks nor the order. [How we make money](https://peptidesfor.dog/about/how-we-make-money/)
+
+## Documentation
+
+- [Install guide](docs/install.md)
+- [Examples](docs/examples.md)
+- [The server and its four lookups](docs/server.md)
+- [The seven checks](docs/seven-checks.md)
+- [Privacy](docs/privacy.md)
+- [Working on this repository](docs/development.md)
+- [Changes](CHANGELOG.md)
+
+## Help and corrections
+
+Found a wrong fact? [Tell us](https://peptidesfor.dog/about/corrections/) or open an issue. To take part, read [how to help](https://github.com/peptidesfor/.github/blob/main/CONTRIBUTING.md).
+
+Made by [Peptidesfor](https://github.com/peptidesfor): [peptidesfor.dog](https://peptidesfor.dog), [peptidesfor.cat](https://peptidesfor.cat) and [peptidesfor.horse](https://peptidesfor.horse).
