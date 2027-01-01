@@ -1,6 +1,6 @@
 # The server
 
-The server is not live yet. Its address will be `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It uses Streamable HTTP, is read-only and needs no sign-in.
+The server's address is `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It uses Streamable HTTP, is read-only and needs no sign-in.
 
 | Lookup | Send | Returns |
 |---|---|---|

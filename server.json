@@ -3,7 +3,21 @@
   "name": "dog.peptidesfor/pet-peptide-check",
   "title": "Peptides For Pets",
   "description": "Check pet peptide sellers and look up peptides and conditions for dogs, cats and horses. No doses.",
-  "version": "0.1.0",
-  "websiteUrl": "https://peptidesfor.dog",
-  "remotes": [{ "type": "streamable-http", "url": "https://peptidesfor.dog/api/mcp/" }]
+  "version": "0.2.0",
+  "websiteUrl": "https://peptidesfor.dog/ai/connect/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peptidesfor.dog/api/mcp/"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/PeptidesFor/pet-peptide-check/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }

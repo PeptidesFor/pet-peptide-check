@@ -1,6 +1,6 @@
 # Install guide
 
-The server's address is `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It needs no account or key. It is not live yet.
+The server's address is `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It needs no account or key.
 
 ## Claude Code
 
@@ -39,6 +39,12 @@ Most apps read a file with this shape. Your app's own guide says where the file 
 }
 ```
 
+**Gemini CLI**, the lookups only:
+
+```
+gemini extensions install https://github.com/PeptidesFor/pet-peptide-check
+```
+
 ## An app that reads skills but not plugins
 
 Copy the two folders in `plugins/pet-peptide-check/skills/` into your app's skills folder. Each holds one `SKILL.md`. Without the server, they read the shop's own pages instead.
@@ -47,6 +53,6 @@ Copy the two folders in `plugins/pet-peptide-check/skills/` into your app's skil
 
 | You see | Try |
 |---|---|
-| "Not found" or no connection | Check the last slash. Until the release, this is expected. |
+| "Not found" or no connection | Check the last slash. |
 | The skill does not start | Name it: "Use the check-pet-peptide-seller skill" |
 | A shop is not covered | The assistant gets the seven checks to do by hand |
