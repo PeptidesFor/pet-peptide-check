@@ -19,4 +19,4 @@ The server runs inside our websites and reads the same facts as the pages, so a 
 
 ## For registries
 
-`server.json` is our entry for the [official MCP registry](https://registry.modelcontextprotocol.io). It is not submitted yet.
+The server is in the [official MCP registry](https://registry.modelcontextprotocol.io) as [`dog.peptidesfor/pet-peptide-check`](https://registry.modelcontextprotocol.io/v0/servers?search=dog.peptidesfor). `server.json` is that entry.
