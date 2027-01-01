@@ -2,6 +2,8 @@
 
 # Pet peptide check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-peptidesfor-pet-peptide-check-ca63eb64/badge.svg)](https://www.tensorblock.co/mcp/servers/github-peptidesfor-pet-peptide-check-ca63eb64)
+
 Two skills and one server that let Claude check a shop selling peptides for dogs, cats or horses, and help you get ready to talk to your vet. They give no doses.
 
 > The server is live. The skills also run without it: then they check a shop by reading the shop's own pages. Steps for each app are on [peptidesfor.dog/ai](https://peptidesfor.dog/ai/).
