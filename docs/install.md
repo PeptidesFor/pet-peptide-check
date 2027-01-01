@@ -1,13 +1,13 @@
 # Install guide
 
-The server's address is `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It needs no account or key. **It is not live yet.**
+The server's address is `https://peptidesfor.dog/api/mcp/`. Keep the last slash. It needs no account or key. It is not live yet.
 
 ## Claude Code
 
 Skills and server together:
 
 ```
-/plugin install pet-peptide-check --marketplace peptidesfor/pet-peptide-check
+/plugin install pet-peptide-check --marketplace PeptidesFor/pet-peptide-check
 ```
 
 The server alone:
@@ -41,7 +41,7 @@ Most apps read a file with this shape. Your app's own guide says where the file 
 
 ## An app that reads skills but not plugins
 
-Copy the two folders in `plugins/pet-peptide-check/skills/` into your app's skills folder. Each holds one `SKILL.md`. They work without the server, but then read the shop's own pages instead.
+Copy the two folders in `plugins/pet-peptide-check/skills/` into your app's skills folder. Each holds one `SKILL.md`. Without the server, they read the shop's own pages instead.
 
 ## If something goes wrong
 

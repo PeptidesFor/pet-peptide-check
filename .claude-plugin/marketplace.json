@@ -1,6 +1,7 @@
 {
   "name": "peptides-for-pets",
   "owner": { "name": "Peptides For Pets" },
+  "description": "Skills for owners thinking about peptides for a dog, cat or horse.",
   "plugins": [
     {
       "name": "pet-peptide-check",

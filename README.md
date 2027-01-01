@@ -2,9 +2,9 @@
 
 # Pet peptide check
 
-Is this shop any good, and what do I ask my vet? Two skills and one server help Claude answer that for dogs, cats and horses. They give no doses.
+Two skills and one server that let Claude check a shop selling peptides for dogs, cats or horses, and help you get ready to talk to your vet. They give no doses.
 
-> **Status:** the server is not live yet. The skills install and run without it: for a shop they then read its own pages, and the lookups start working when the server is released.
+> The server is not live yet. The skills already install and run without it. Until it is released, they check a shop by reading the shop's own pages.
 
 ## What you can ask
 
@@ -20,7 +20,7 @@ More in [examples](docs/examples.md).
 **Claude Code**, skills and server together:
 
 ```
-/plugin install pet-peptide-check --marketplace peptidesfor/pet-peptide-check
+/plugin install pet-peptide-check --marketplace PeptidesFor/pet-peptide-check
 ```
 
 **Claude on the web or phone**, the lookups only, once the server is live: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peptides%20For%20Pets&connectorUrl=https%3A%2F%2Fpeptidesfor.dog%2Fapi%2Fmcp%2F).
@@ -56,8 +56,12 @@ A shop answer from the server links to that shop. Some of those links pay us a c
 - [Working on this repository](docs/development.md)
 - [Changes](CHANGELOG.md)
 
+## Licence
+
+The code and text here are under the [MIT licence](LICENSE). The Peptidesfor name, logo and animal drawings are not.
+
 ## Help and corrections
 
-Found a wrong fact? [Tell us](https://peptidesfor.dog/about/corrections/) or open an issue. To take part, read [how to help](https://github.com/peptidesfor/.github/blob/main/CONTRIBUTING.md).
+Found a wrong fact? [Tell us](https://peptidesfor.dog/about/corrections/) or open an issue. To take part, read [how to help](https://github.com/PeptidesFor/.github/blob/main/CONTRIBUTING.md).
 
-Made by [Peptidesfor](https://github.com/peptidesfor): [peptidesfor.dog](https://peptidesfor.dog), [peptidesfor.cat](https://peptidesfor.cat) and [peptidesfor.horse](https://peptidesfor.horse).
+Made by [Peptidesfor](https://github.com/PeptidesFor): [peptidesfor.dog](https://peptidesfor.dog), [peptidesfor.cat](https://peptidesfor.cat) and [peptidesfor.horse](https://peptidesfor.horse).

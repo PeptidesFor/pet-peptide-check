@@ -14,4 +14,4 @@
 2. Ask Claude the questions in `evals/evals.json` with the plugin installed.
 3. Raise `version` in `plugins/pet-peptide-check/.claude-plugin/plugin.json` and add a line to `CHANGELOG.md`.
 
-The content rules are in [how to help](https://github.com/peptidesfor/.github/blob/main/CONTRIBUTING.md#rules-for-the-content).
+The content rules are in [how to help](https://github.com/PeptidesFor/.github/blob/main/CONTRIBUTING.md#rules-for-the-content).
