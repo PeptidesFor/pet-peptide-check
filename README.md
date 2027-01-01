@@ -4,7 +4,7 @@
 
 Two skills and one server that let Claude check a shop selling peptides for dogs, cats or horses, and help you get ready to talk to your vet. They give no doses.
 
-> The server is not live yet. The skills already install and run without it. Until it is released, they check a shop by reading the shop's own pages.
+> The server is live. The skills also run without it: then they check a shop by reading the shop's own pages. Steps for each app are on [peptidesfor.dog/ai](https://peptidesfor.dog/ai/).
 
 ## What you can ask
 
@@ -15,6 +15,8 @@ Two skills and one server that let Claude check a shop selling peptides for dogs
 
 More in [examples](docs/examples.md).
 
+![An example answer: VetBiologix passes 5 of 7 checks](assets/example-answer.png)
+
 ## Install
 
 **Claude Code**, skills and server together:
@@ -23,7 +25,7 @@ More in [examples](docs/examples.md).
 /plugin install pet-peptide-check --marketplace PeptidesFor/pet-peptide-check
 ```
 
-**Claude on the web or phone**, the lookups only, once the server is live: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peptides%20For%20Pets&connectorUrl=https%3A%2F%2Fpeptidesfor.dog%2Fapi%2Fmcp%2F).
+**Claude on the web or phone**, the lookups only: [add the connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Peptides%20For%20Pets&connectorUrl=https%3A%2F%2Fpeptidesfor.dog%2Fapi%2Fmcp%2F).
 
 Other apps are in the [install guide](docs/install.md).
 
