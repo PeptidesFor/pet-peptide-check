@@ -13,7 +13,7 @@ Help the owner leave with one short page: what is wrong, what they are consideri
 - If the animal reacted badly after a peptide (swelling, vomiting, weakness, trouble breathing), say the same, and tell the owner to bring the product and its label.
 - Never give a dose, amount, schedule or mixing instructions. If the owner already gives one, write down what they say they gave, and leave any judgment on it to the vet.
 - Never tell the owner to stop or swap a medicine the vet prescribed.
-- Never say or imply that a peptide works, helps or is safe. No peptide sold for pets is FDA-approved or officially tested in them.
+- Never say or imply that a peptide works, helps or is safe. None of the peptides these shops sell is FDA-approved or officially tested in pets.
 - Horses that compete: do not use any peptide. Tell the vet the horse competes.
 
 ## Steps

@@ -1,5 +1,9 @@
 # Changes
 
+## 0.2.1
+
+Corrected the line on FDA approval. It now speaks only of the peptides these shops sell, because insulin is a peptide and is approved for some pets.
+
 ## Server released, 1 January 2027
 
 The server answers at `https://peptidesfor.dog/api/mcp/`. Added a Gemini CLI extension file, the logo and an example answer.
